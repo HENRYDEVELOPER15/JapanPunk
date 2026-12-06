@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+<html lang="es">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <meta content="Explora la cultura pop japonesa: anime, manga, videojuegos, moda y turismo temático." name="description"/>
+  <title>
+   JAPANPUNK | Cultura pop japonesa
+  </title>
+  <link href="https://fonts.googleapis.com" rel="preconnect"/>
+  <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&amp;family=Zen+Dots&amp;display=swap" rel="stylesheet"/>
+  <link href="css/styles.css" rel="stylesheet"/>
+  <script defer src="js/navegacion.js"></script>
+  <script defer src="js/carrusel.js"></script>
+  <script defer src="js/turismo.js"></script>
+ </head>
+ <body>
+  <a class="saltar" href="#contenido">
+   Saltar al contenido
+  </a>
+  <header class="encabezado">
+   <div class="contenedor barra">
+    <a class="logo" href="#inicio">
+     JAPAN<span>PUNK</span>
+     <small>
+      <span lang="ja">
+       日本
+      </span>
+      / JAPAN
+     </small>
+    </a>
+    <nav aria-label="Navegación principal" class="menu" id="menu-principal">
+     <a href="#inicio">
+      Inicio
+     </a>
+     <div class="menu-desplegable" data-dropdown="">
+      <button aria-controls="submenu-explorar" aria-expanded="false" class="menu-disparador" type="button">
+       Explorar
+       <span aria-hidden="true">
+        ⌄
+       </span>
+      </button>
+      <div class="submenu" id="submenu-explorar">
+       <a href="#cultura">
+        Cultura
+       </a>
+       <a href="#anime">
+        Anime y manga
+       </a>
+       <a href="#moda">
+        Moda
+       </a>
+      </div>
+     </div>
+     <a href="#eventos">
+      Eventos
+     </a>
+     <a href="#turismo">
+      Turismo
+     </a>
+    </nav>
+    <nav aria-label="Idioma" class="idiomas">
+     <a aria-current="page" href="index.html" hreflang="es" lang="es">
+      ES
+     </a>
+     <span aria-hidden="true">
+      /
+     </span>
+     <a href="en.html" hreflang="en" lang="en">
+      EN
+     </a>
+    </nav>
+    <button aria-controls="menu-principal" aria-expanded="false" aria-label="Abrir menú" class="menu-movil" type="button">
+    </button>
+   </div>
+  </header>
+  <main id="contenido" tabindex="-1">
+
+    <!-- HERO  -->
+   <section class="hero" id="inicio">
+
+    <div class="contenedor hero-contenido">
+     <h1>
+      Explora la cultura
+      <span>
+       pop japonesa
+      </span>
+     </h1>
+     <p>
+      Anime, manga, videojuegos, música y moda urbana. Descubre las expresiones del Japón contemporáneo que conectan a aficionados de todo el mundo.
+     </p>
+     <div class="acciones">
+      <a class="boton" href="#cultura">
+       Comenzar a explorar
+      </a>
+      <a class="boton boton-secundario" href="#anime">
+       Ver anime y manga
+      </a>
+     </div>
+    </div>
+   </section>
+
+   <!-- Introducción -->
+   <section class="seccion introduccion" id="cultura">
+    <div class="contenedor dos-columnas">
+     <div class="texto-intro">
+      <h2>
+       Conoce la cultura pop de Japón
+      </h2>
+      <p>
+       Japón reúne expresiones creativas que van desde la narrativa del manga hasta los videojuegos, la música y las tendencias de moda urbana. Estas manifestaciones se comparten dentro y fuera del país a través del entretenimiento y las comunidades de aficionados.
+      </p>
+      <p>
+       JAPANPUNK te invita a conocerlas en un mismo espacio.
+      </p>
+      <a class="boton" href="#anime">
+       Explorar contenidos
+      </a>
+     </div>
+     <div class="collage">
+      <img alt="referentes de anime" src="images/cultura-anime.jpg"/>
+      <img alt="paisaje urbano de Tokio" src="images/foto-tokio.jpg"/>
+      <div class="collage-vertical">
+       <img alt="música japonesa" src="images/cultura-musica.jpg"/>
+       <img alt="videojuegos" src="images/cultura-gaming.jpg"/>
+      </div>
+     </div>
+    </div>
+   </section>
+
+   <!--Anime y manga -->
+   <section class="seccion anime" id="anime">
+    
+    <div class="contenedor">
+     <div class="titulo-seccion">
+      <h2>
+       Historias que cruzan fronteras
+      </h2>
+      <p>
+       Obras representativas de la difusión internacional de la cultura pop japonesa.
+      </p>
+     </div>
+     <div aria-label="Carrusel de anime" class="carrusel carrusel--anime" data-carousel="" role="region">
+      <div class="carrusel-ventana">
+       <div class="tarjetas carrusel-pista" id="pista-anime">
+        <article class="tarjeta">
+         <img alt="Dragon Ball" src="images/dragon-ball.jpg"/>
+         <div class="tarjeta-texto">
+          <h3>
+           Dragon Ball
+          </h3>
+          <p>
+           Las aventuras de Goku reúnen artes marciales, humor y mundos fantásticos.
+          </p>
+         </div>
+        </article>
+        <article class="tarjeta">
+         <img alt="Naruto" src="images/naruto.jpg"/>
+         <div class="tarjeta-texto">
+          <h3>
+           Naruto
+          </h3>
+          <p>
+           La historia de un joven ninja que busca ser reconocido mientras construye lazos de amistad.
+          </p>
+         </div>
+        </article>
+        <article class="tarjeta">
+         <img alt="Pokémon" src="images/pokemon.jpg"/>
+         <div class="tarjeta-texto">
+          <h3>
+           Pokémon
+          </h3>
+          <p>
+           Un universo de criaturas, entrenadores y aventuras que conecta anime y videojuegos.
+          </p>
+         </div>
+        </article>
+        <article class="tarjeta">
+         <img alt="Ilustración temática de One Piece" loading="lazy" src="images/one-pice.jpg"/>
+         <div class="tarjeta-texto">
+          <h3>
+           One Piece
+          </h3>
+          <p>
+           Un grupo de piratas recorre los mares en busca de aventuras y un tesoro legendario.
+          </p>
+         </div>
+        </article>
+        <article class="tarjeta">
+         <img alt="Ilustración temática de Death Note" loading="lazy" src="images/death-note.jpg"/>
+         <div class="tarjeta-texto">
+          <h3>
+           Death Note
+          </h3>
+          <p>
+           Un cuaderno sobrenatural desencadena un duelo intelectual sobre el poder y la justicia.
+          </p>
+         </div>
+        </article>
+        <article class="tarjeta">
+         <img alt="Ilustración temática de Demon Slayer" loading="lazy" src="images/demon-slayer.jpg"/>
+         <div class="tarjeta-texto">
+          <h3>
+           Demon Slayer
+          </h3>
+          <p>
+           Tanjiro emprende un viaje para proteger a su hermana y combatir demonios.
+          </p>
+         </div>
+        </article>
+        <article class="tarjeta">
+         <img alt="Ilustración temática de Sailor Moon" loading="lazy" src="images/sailor-moon.jpg"/>
+         <div class="tarjeta-texto">
+          <h3>
+           Sailor Moon
+          </h3>
+          <p>
+           Guerreras mágicas protegen la Tierra mientras descubren el valor de la amistad.
+          </p>
+         </div>
+        </article>
+       </div>
+      </div>
+      <div class="carrusel-controles" hidden="">
+       <button aria-controls="pista-anime" aria-label="Anterior" class="flecha" data-prev="" type="button">
+        ‹
+       </button>
+       <div class="carrusel-indicadores" data-dots="">
+       </div>
+       <button aria-controls="pista-anime" aria-label="Siguiente" class="flecha" data-next="" type="button">
+        ›
+       </button>
+       <span aria-atomic="true" aria-live="polite" class="solo-lectores" data-status="">
+       </span>
+      </div>
+     </div>
+    </div>
+   </section>
+
+   <!-- Eventos-->
+   <section class="seccion eventos" id="eventos">
+    <div class="contenedor">
+     <div class="titulo-seccion">
+      <h2>
+       Eventos y entretenimiento
+      </h2>
+      <p>
+       De los videojuegos retro a los conciertos, conoce distintas formas de disfrutar la cultura pop.
+      </p>
+     </div>
+     <div aria-label="Carrusel de eventos" class="carrusel carrusel--eventos" data-carousel="" role="region">
+      <div class="carrusel-ventana">
+       <div class="bloque-eventos carrusel-pista" id="pista-eventos">
+        <article class="evento">
+         <div class="evento-texto">
+          <h3>
+           Videojuegos retro
+          </h3>
+          <p>
+           Las consolas clásicas y los salones recreativos forman parte de la historia del entretenimiento digital japonés.
+          </p>
+         </div>
+         <img alt="Videojuegos retro" src="images/cultura-gaming.jpg"/>
+        </article>
+        <article class="evento">
+         <div class="evento-texto">
+          <h3>
+           Arcades y centros recreativos
+          </h3>
+          <p>
+           Los game centers reúnen máquinas de ritmo, juegos de habilidad y títulos clásicos. Son espacios de encuentro para aficionados.
+          </p>
+         </div>
+         <img alt="Arcades y centros recreativos" loading="lazy" src="images/turismo-arcades.jpg"/>
+        </article>
+        <article class="evento">
+         <div class="evento-texto">
+          <h3>
+           Convenciones de manga
+          </h3>
+          <p>
+           Comic Market (Comiket) reúne comunidades de creadores y lectores de publicaciones independientes, conocidas como dōjinshi.
+          </p>
+         </div>
+         <img alt="Convenciones de manga" loading="lazy" src="images/convencion-manga.jpg"/>
+        </article>
+        <article class="evento">
+         <div class="evento-texto">
+          <h3>
+           Eventos de cosplay
+          </h3>
+          <p>
+           El cosplay combina diseño de vestuario, interpretación y fotografía. Los encuentros permiten compartir el trabajo creativo con otros aficionados.
+          </p>
+         </div>
+         <img alt="Eventos de cosplay" loading="lazy" src="images/envento-cosplay.jpg">
+        </article>
+        <article class="evento">
+         <div class="evento-texto">
+          <h3>
+           Torneos de pelea — FGC
+          </h3>
+          <p>
+           La Fighting Game Community se reúne en competiciones de Street Fighter, Tekken y Guilty Gear, como EVO Japan.
+          </p>
+         </div>
+         <img alt="Torneos de pelea — FGC" loading="lazy" src="images/evento-pelea.avif"/>
+        </article>
+        <article class="evento">
+         <div class="evento-texto">
+          <h3>
+           Música y conciertos
+          </h3>
+          <p>
+           El J-pop, el J-rock y las bandas sonoras de anime conectan a artistas y comunidades de aficionados.
+          </p>
+         </div>
+         <img alt="Música y conciertos" loading="lazy" src="images/cultura-musica.jpg"/>
+        </article>
+       </div>
+      </div>
+      <div class="carrusel-controles" hidden="">
+       <button aria-controls="pista-eventos" aria-label="Anterior" class="flecha" data-prev="" type="button">
+        ‹
+       </button>
+       <div class="carrusel-indicadores" data-dots="">
+       </div>
+       <button aria-controls="pista-eventos" aria-label="Siguiente" class="flecha" data-next="" type="button">
+        ›
+       </button>
+       <span aria-atomic="true" aria-live="polite" class="solo-lectores" data-status="">
+       </span>
+      </div>
+     </div>
+    </div>
+   </section>
+
+   <!--  Moda -->
+   <section class="seccion moda" id="moda">
+    
+    <div class="contenedor dos-columnas">
+     <div class="texto-moda">
+      <h2>
+       Moda japonesa
+      </h2>
+      <p>
+       En espacios como Harajuku se encuentran propuestas de moda urbana, combinaciones de ropa, accesorios y estilos alternativos que expresan distintas identidades creativas.
+      </p>
+      <p>
+       Explora algunas de estas tendencias sin confundirlas con la forma de vestir de toda la población japonesa.
+      </p>
+     </div>
+     <div class="bloque-moda">
+      <div aria-label="Carrusel de moda" class="carrusel carrusel--moda" data-carousel="" role="region">
+       <div class="carrusel-ventana">
+        <div class="estilo carrusel-pista" id="pista-moda">
+         <figure class="foto-moda">
+          <img alt="Estilos de Harajuku" src="images/harajuku.jpg"/>
+          <figcaption>
+           Estilos de Harajuku
+          </figcaption>
+         </figure>
+         <figure class="foto-moda">
+          <img alt="Ilustración de Lolita" loading="lazy" src="images/moda-lolita.jpg"/>
+          <figcaption>
+           Lolita
+          </figcaption>
+         </figure>
+         <figure class="foto-moda">
+          <img alt="Ilustración de Visual Kei" loading="lazy" src="images/moda-key.jpg"/>
+          <figcaption>
+           Visual Kei
+          </figcaption>
+         </figure>
+         <figure class="foto-moda">
+          <img alt="Ilustración de Moda urbana" loading="lazy" src="images/moda-streetwear.webp"/>
+          <figcaption>
+           Moda urbana
+          </figcaption>
+         </figure>
+        </div>
+       </div>
+       <div class="carrusel-controles" hidden="">
+        <button aria-controls="pista-moda" aria-label="Anterior" class="flecha" data-prev="" type="button">
+         ‹
+        </button>
+        <div class="carrusel-indicadores" data-dots="">
+        </div>
+        <button aria-controls="pista-moda" aria-label="Siguiente" class="flecha" data-next="" type="button">
+         ›
+        </button>
+        <span aria-atomic="true" aria-live="polite" class="solo-lectores" data-status="">
+        </span>
+       </div>
+      </div>
+     </div>
+    </div>
+   </section>
+
+   <!-- Turismo -->
+   <section class="seccion turismo" id="turismo">
+    
+    <div class="contenedor">
+     <div class="titulo-seccion">
+      <h2>
+       Turismo temático
+      </h2>
+      <p>
+       Lugares y tipos de experiencias vinculados con la cultura pop en Japón.
+      </p>
+     </div>
+     <div aria-label="Filtrar destinos" class="categorias" data-filters="" role="group">
+      <button aria-pressed="true" data-filter="all" type="button">
+       Todos
+      </button>
+      <button aria-pressed="false" data-filter="anime" type="button">
+       Anime
+      </button>
+      <button aria-pressed="false" data-filter="gaming" type="button">
+       Videojuegos
+      </button>
+      <button aria-pressed="false" data-filter="fashion" type="button">
+       Moda
+      </button>
+      <button aria-pressed="false" data-filter="entertainment" type="button">
+       Entretenimiento
+      </button>
+     </div>
+     <div class="galeria">
+      <figure data-category="anime gaming">
+       <img alt="Akihabara" src="images/turismo-akihabara.jpg"/>
+       <figcaption>
+        Akihabara
+       </figcaption>
+      </figure>
+      <figure data-category="gaming entertainment">
+       <img alt="Salones recreativos" src="images/turismo-arcades.jpg"/>
+       <figcaption>
+        Salones recreativos
+       </figcaption>
+      </figure>
+      <figure data-category="fashion">
+       <img alt="Calle Takeshita" src="images/turismo-takeshita.webp"/>
+       <figcaption>
+        Calle Takeshita
+       </figcaption>
+      </figure>
+      <figure data-category="fashion entertainment">
+       <img alt="Shibuya" src="images/turismo-shibuya.jpg"/>
+       <figcaption>
+        Shibuya
+       </figcaption>
+      </figure>
+     </div>
+     <p aria-live="polite" class="solo-lectores" data-filter-status="">
+     </p>
+    </div>
+   </section>
+  </main>
+  <!-- Pie de página -->
+  <footer class="pie">
+   
+   <div class="contenedor pie-columnas">
+    <div class="pie-marca">
+     <a class="logo" href="#inicio">
+      JAPAN<span>PUNK</span>
+      <small>
+       <span lang="ja">
+        日本
+       </span>
+       / JAPAN
+      </small>
+     </a>
+     <p>
+      Proyecto académico de Programación Web.
+     </p>
+    </div>
+    <nav aria-label="Enlaces rápidos" class="pie-enlaces">
+     <h2>
+      Navegación
+     </h2>
+     <a href="#inicio">
+      Inicio
+     </a>
+     <a href="#cultura">
+      Cultura
+     </a>
+     <a href="#anime">
+      Anime y manga
+     </a>
+     <a href="#eventos">
+      Eventos
+     </a>
+     <a href="#moda">
+      Moda
+     </a>
+     <a href="#turismo">
+      Turismo
+     </a>
+    </nav>
+    <div class="pie-redes">
+     <h2>
+      Redes sociales
+     </h2>
+     <div aria-label="Redes previstas" class="redes">
+    
+      <span title="Instagram">
+       <svg aria-label="Instagram" fill="none" height="22" role="img" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" style="display: block;" viewbox="0 0 24 24" width="22" xmlns="http://www.w3.org/2000/svg">
+        <rect height="18" rx="5" width="18" x="3" y="3">
+        </rect>
+        <circle cx="12" cy="12" r="4">
+        </circle>
+        <circle cx="17.5" cy="6.5" fill="currentColor" r="1" stroke="none">
+        </circle>
+       </svg>
+      </span>
+      <span title="YouTube">
+       <svg aria-label="YouTube" fill="none" height="22" role="img" stroke="currentColor" stroke-linejoin="round" stroke-width="2" style="display: block;" viewbox="0 0 24 24" width="22" xmlns="http://www.w3.org/2000/svg">
+        <rect height="14" rx="4" width="20" x="2" y="5">
+        </rect>
+        <path d="M10 9 L16 12 L10 15 Z" fill="currentColor" stroke="none">
+        </path>
+       </svg>
+      </span>
+      <span title="TikTok">
+       <svg aria-label="TikTok" fill="currentColor" height="22" role="img" style="display: block;" viewbox="0 0 24 24" width="22" xmlns="http://www.w3.org/2000/svg">
+        <path d="M14 2h3c.3 2.5 2 4.1 5 4.4v3.1a9 9 0 0 1-5-1.6v8.2a6.5 6.5 0 1 1-6.5-6.5h.8v3.2a3.3 3.3 0 1 0 2.7 3.3V2z">
+        </path>
+       </svg>
+      </span>
+     </div>
+    </div>
+   </div>
+  </footer>
+ </body>
+</html>
